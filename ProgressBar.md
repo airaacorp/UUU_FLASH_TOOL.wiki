@@ -29,9 +29,9 @@ ProgressBar {
     }
 }
 ```
-* ## Purpose: This progress bar (progressBar) visualizes the progress of a single file transfer.
-* ## Usage: Its value property is bound to transferProgress.progress, which reflects the current progress of the ongoing file transfer. The connectedDevices.length > 0 condition ensures that the progress bar is only active when at least one device is connected.
-* ## Visual Representation: The width of the inner Rectangle (p1id) within the progress bar changes dynamically based on the value, giving a visual indication of the current progress. Colors change to reflect different states (red for stopped, green for completed, colors.inprogresscolor for ongoing).
+*  Purpose: This progress bar (progressBar) visualizes the progress of a single file transfer.
+* Usage: Its value property is bound to transferProgress.progress, which reflects the current progress of the ongoing file transfer. The connectedDevices.length > 0 condition ensures that the progress bar is only active when at least one device is connected.
+* Visual Representation: The width of the inner Rectangle (p1id) within the progress bar changes dynamically based on the value, giving a visual indication of the current progress. Colors change to reflect different states (red for stopped, green for completed, colors.inprogresscolor for ongoing).
 
 2. Over all file Transfer Progress Bar. (Displays aggregated progress across all ongoing file transfers)
 
