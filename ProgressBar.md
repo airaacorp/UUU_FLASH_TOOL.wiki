@@ -59,3 +59,6 @@ ProgressBar {
     }
 }
 ```
+* **Purpose**: This progress bar (progressBar2) represents the overall progress of all ongoing file transfers.
+* **Usage**: Similar to progressBar, its value property (transferProgress.overallProgress) tracks the aggregated progress across all file transfers. It also respects the condition connectedDevices.length > 0 to ensure it only displays when devices are connected.
+* **Visual Representation**: The width of the inner Rectangle (singleFileprogressId) within the progress bar changes dynamically based on value, indicating the overall progress. It uses colors (red, green, colors.inprogresscolor) to signify different states (stopped, completed, ongoing).
