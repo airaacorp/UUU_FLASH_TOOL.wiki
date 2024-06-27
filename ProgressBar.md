@@ -6,3 +6,4 @@ The ProgressBar component in the mfgPopup serves to visually represent the progr
 
 1. Single file Transfer Progress Bar.
 1. Over all file Transfer Progress Bar.
+
