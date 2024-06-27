@@ -4,5 +4,5 @@ The ProgressBar component in the mfgPopup serves to visually represent the progr
 
 ### Progress Bar and Types in UUU_Tool
 
-1.Single file Transfer Progress Bar.
-2.Over all file Transfer Progress Bar.
+1. 1.Single file Transfer Progress Bar.
+1. 2.Over all file Transfer Progress Bar.
