@@ -1,6 +1,6 @@
 ## Progress-Bar Over View 
 
-** Components **
+### Components 
 
     TransferProgress
         Handles backend communication and updates frontend UI with transfer progress.
