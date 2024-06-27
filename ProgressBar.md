@@ -4,7 +4,7 @@ The ProgressBar component in the mfgPopup serves to visually represent the progr
 
 ### Progress Bar and Types in UUU_Tool
 
-1. Single file Transfer Progress Bar. (Tracks progress for individual file transfers initiated through the application)
+### 1. Single file Transfer Progress Bar. (Tracks progress for individual file transfers initiated through the application)
 ```
 ProgressBar {
     id: progressBar
@@ -33,7 +33,7 @@ ProgressBar {
 * **Usage**: Its value property is bound to transferProgress.progress, which reflects the current progress of the ongoing file transfer. The connectedDevices.length > 0 condition ensures that the progress bar is only active when at least one device is connected.
 * **Visual Representation**: The width of the inner Rectangle (p1id) within the progress bar changes dynamically based on the value, giving a visual indication of the current progress. Colors change to reflect different states (red for stopped, green for completed, colors.inprogresscolor for ongoing).
 
-2. Over all file Transfer Progress Bar. (Displays aggregated progress across all ongoing file transfers)
+### 2. Over all file Transfer Progress Bar. (Displays aggregated progress across all ongoing file transfers)
 
 ```
 ProgressBar {
