@@ -29,5 +29,5 @@ ProgressBar {
     }
 }
 ```
-1. Over all file Transfer Progress Bar. (Displays aggregated progress across all ongoing file transfers)
+2. Over all file Transfer Progress Bar. (Displays aggregated progress across all ongoing file transfers)
 
