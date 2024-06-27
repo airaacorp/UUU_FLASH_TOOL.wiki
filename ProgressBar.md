@@ -35,3 +35,27 @@ ProgressBar {
 
 2. Over all file Transfer Progress Bar. (Displays aggregated progress across all ongoing file transfers)
 
+```
+ProgressBar {
+    id: progressBar2
+    implicitWidth: parent.width - 10
+    implicitHeight: 43
+    Layout.alignment: Qt.AlignBottom | Qt.AlignHCenter
+    value: transferProgress.overallProgress && connectedDevices.length > 0 ? transferProgress.overallProgress : 0
+
+    contentItem: Rectangle {
+        border.color: colors.bordercolor
+        clip: true
+        color: colors.backgroundcolor
+        border.width: 2
+
+        Rectangle {
+            anchors.top: parent.top
+            anchors.left: parent.left
+            implicitWidth: parent.width * parent.parent.value
+            implicitHeight: parent.height
+            color: (mfgPopup.stoped===true)?"red":(parent.width === implicitWidth) ? "green":colors.inprogresscolor
+        }
+    }
+}
+```
