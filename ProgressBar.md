@@ -5,7 +5,7 @@ The ProgressBar component in the mfgPopup serves to visually represent the progr
 ### Progress Bar and Types in UUU_Tool
 
 ### 1. Single file Transfer Progress Bar. (Tracks progress for individual file transfers initiated through the application)
-```
+```qml
 ProgressBar {
     id: progressBar
     implicitWidth: parent.width - 10
