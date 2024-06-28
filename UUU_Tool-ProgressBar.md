@@ -1,6 +1,6 @@
 ## OverView
 
-The ProgressBar component in the mfgPopup serves to visually represent the progress of file transfers initiated through the application. It provides real-time feedback to users on the completion status of individual file transfers and overall operations.
+This document provides an overview of the progress bars used in the UUU_Tool project. The progress bars indicate the status of transfer operations in the application. There are two progress bars: one for single transfer progress and one for overall progress.
 
 ### Progress Bar and Types in UUU_Tool
 
