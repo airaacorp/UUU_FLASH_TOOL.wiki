@@ -35,7 +35,7 @@ ProgressBar {
 
 ### 2. Over all file Transfer Progress Bar. (Displays aggregated progress across all ongoing file transfers)
 
-```
+```qml
 ProgressBar {
     id: progressBar2
     implicitWidth: parent.width - 10
