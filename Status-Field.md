@@ -9,7 +9,7 @@ void transferCompleted();
 
 **Signal usage**
 
-`` if (m_overallProgress >= 1.0) {
+if (m_overallProgress >= 1.0) {
         m_progress = 0;
         m_overallProgress = 0;
         emit progressChanged(m_progress);
@@ -18,4 +18,4 @@ void transferCompleted();
     m_running = true;
     m_timer->start(100);
     emit transferStarted();
-}``
+}## ## 
