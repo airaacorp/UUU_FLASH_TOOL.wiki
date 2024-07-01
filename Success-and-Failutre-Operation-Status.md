@@ -37,23 +37,14 @@ int TransferProgress::success() const
 {
    return m_success;
 }
-// Setter for success count
-void TransferProgress::setSuccess(int success)
-{
 
-    qDebug()<< "SetSuccess "<<success ;
-}
 // Getter for fail count
 int TransferProgress::fail() const
 {
    return m_fail;
 }
 
-// Setter for fail count
-void TransferProgress::setFail(int fail)
-{
-    qDebug() << "setfail: "<< fail;
-}
+
 void TransferProgress::successStatus(int success)
 {
     m_success = success; // Set the success status
