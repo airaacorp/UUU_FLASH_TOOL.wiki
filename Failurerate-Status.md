@@ -4,11 +4,11 @@ This documentation provides an overview of the failurerate status implemented in
 The failurerate emits a signal and is updated based on successful and failed operations
 during the transfer process.
 
-### TransferProgress Class
+## TransferProgress Class
 
 The TransferProgress class provides failurerate status for the file transfer process.
 
-#### Class Definition
+### Class Definition
 
 ```cpp
 class TransferProgress : public QObject
@@ -59,7 +59,7 @@ double TransferProgress::failureRate() const
 }
 ```
 
-**# Calculating and updating the failurerate**
+## Calculating and updating the failurerate
 
 ```cpp
 /**
